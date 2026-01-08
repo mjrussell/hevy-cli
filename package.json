@@ -1,0 +1,57 @@
+{
+  "name": "hevy-cli",
+  "version": "0.1.0",
+  "description": "Unofficial CLI for Hevy workout tracking",
+  "author": "Matt Russell <matthewjosephrussell@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mjrussell/hevy-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/mjrussell/hevy-cli/issues"
+  },
+  "homepage": "https://github.com/mjrussell/hevy-cli#readme",
+  "keywords": [
+    "hevy",
+    "cli",
+    "workout",
+    "fitness",
+    "exercise",
+    "gym",
+    "tracking",
+    "unofficial"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "hevy": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.0"
+  }
+}
